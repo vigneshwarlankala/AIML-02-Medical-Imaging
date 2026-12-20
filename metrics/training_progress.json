@@ -14,6 +14,6 @@
     "training_loss":  0.1688,
     "task":  "14-class multi-label chest X-ray classification",
     "model":  "DenseNet121",
-    "latest_recorded_epoch":  4,
+    "latest_recorded_epoch":  7,
     "status":  "INTERIM - training not yet confirmed complete"
 }
